@@ -341,6 +341,7 @@
 - [Helix QAC](https://www.perforce.com/products/helix-qac) - Code analyzer verifying compliance with coding standards such as MISRA and AUTOSAR. Certified for functional safety compliance.
 - [LDRA](https://ldra.com/aerospace-defence/capabilities/code-quality-review/) - Sets of Code Quality Review Tools.
 - [NaiveSystems Analyze](https://github.com/naivesystems/analyze) - A static analysis tool for code security and compliance. Its community edition is open-source which supports MISRA C:2012, MISRA C++:2008 and AUTOSAR C++14.
+- [mind-the-ast](https://github.com/ragjarik/mind-the-ast) ![github] - Open-source Clang-based static analyser for MISRA C:2025 and MISRA C++:2023, with SARIF/HTML reports, deviation management, and a Windows x64 viewer.
 - [Awesome Static Analysis](https://github.com/analysis-tools-dev/static-analysis) ![awesome]
 
 ### Timing analysis
