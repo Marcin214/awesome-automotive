@@ -188,6 +188,7 @@
 - [Introduction to LIN](https://elearning.vector.com/mod/page/view.php?id=309) - Vector Informatik, e-learning module.
 - [LIN Supplier ID Registration Authority](https://www.lin-cia.org/id/) - Standardized in the ISO 17987 series.
 - [The LIN Short Story](https://www.nxp.com/files-static/training_pdf/29021_S08_SLIN_WBT.pdf) ![pdf] - NXP Semiconductors.
+- [How the LIN Bus Works](https://ocsaly.com/how-lin-bus-works/) - Ocsaly Academy, free interactive 3D explainer of LIN master/slave scheduling, frame header and checksum.
 
 ### MOST
 - [MOST Cooperation Website](https://www.mostcooperation.com/) - Technology overview and specifications.
@@ -238,6 +239,7 @@
 - [ISO 13400-2:2012](http://read.pudn.com/downloads721/ebook/2887987/BS%20ISO%2013400-2-2012.pdf) ![pdf] - Road vehicles - Diagnostic communication over Internet Protoco (DoIP).-->
 - [Information Posters](https://automotive.softing.com/en/service/order-of-information-poster.html) - Softing Automotive, about UDS, ODX, OTX, DoIP.
 - [Diagnostics and Flashing](https://www.youtube.com/playlist?list=PLLKv-zcGiHJFZ0ueLgYRZfSa6l-eTcwBh) ![video] - Official Vector Informatik YouTube channel, more [here](https://vctr.it/2B8hbJh).
+- [UDS and OBD2 Message Decoder](https://ocsaly.com/tools/uds-obd2-decoder/) - Ocsaly Academy, free browser tool that explains raw CAN, ISO-TP, UDS and OBD-II frames byte by byte (NRCs, DTC status bits).
 - `2013` [Unified Diagnostic Services Protocol Implementation in an Engine Control Unit](https://pdfs.semanticscholar.org/f58e/dbc2c2faf010f03f7fc64798996adc160727.pdf?_ga=2.26818169.519889738.1591091523-1154219747.1586112696) ![pdf]
 - `2011` [Remote Vehicle Diagnostics over the Internet using the DoIP Protocol](https://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.418.5332&rep=rep1&type=pdf) ![pdf]
 - `2008` [Usage of AUTOSAR diagnostic modules in a MOST electronic control unit](https://pdfs.semanticscholar.org/85e2/1a2e7778443f7b113b58b9f9ada812959757.pdf?_ga=2.266760778.519889738.1591091523-1154219747.1586112696) ![pdf]
