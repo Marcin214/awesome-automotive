@@ -297,6 +297,7 @@
 - [Awesome C++](https://github.com/fffaraz/awesome-cpp#readme) ![awesome]
 - [Awesome Embedded](https://github.com/nhivp/Awesome-Embedded) ![awesome]
 - [Awesome MATLAB](https://github.com/mikecroucher/awesome-MATLAB) ![awesome]
+- [TricoreKit](https://github.com/winterlzd/tricore-gcc-macos-arm64) - Community AURIX development toolkit for Apple Silicon, with native TriCore GCC, firmware flashing and debugging.
 
 ### Coding guidelines
 
